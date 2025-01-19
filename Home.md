@@ -1,25 +1,25 @@
 # Gillian's NET-150 Tech Journal 
 
-##Course notes: 
+## Course notes: 
 
 
-#Week One Notes:
+# Week One Notes:
 
-*[[Week One Notes]]
-
-***
-
-
-##Lab Work and/or notes:
-
-*[[Lab and Pre-Lab]]
+* [[Week One Notes]]
 
 ***
 
 
-##Week Two Notes: 
+## Lab Work and/or notes:
 
-*[[Week Two Notes]]
+* [[Lab and Pre-Lab]]
+
+***
+
+
+## Week Two Notes: 
+
+* [[Week Two Notes]]
 
 
 
