@@ -1,4 +1,4 @@
 ###Yaaaay I was told my wiki looked okay: 
 
 
-![](https://www.google.com/search?q=happy+dog+irl&client=ms-android-tmus-us-rvc3&sca_esv=7a9597db14345c5b&udm=2&biw=384&bih=696&sxsrf=ADLYWIJ7955ltEg3qAAvxuG_1b4-rJfP0g%3A1737563287565&ei=lxyRZ7-ZIqP-ptQPxfj2-Ac&oq=happy+dog+irl&gs_lp=EhJtb2JpbGUtZ3dzLXdpei1pbWcaAhgCIg1oYXBweSBkb2cgaXJsMgUQABiABDIGEAAYChgeMgQQABgeMgQQABgeMgYQABgKGB5I_Q1QsAZYswtwAHgAkAEAmAGtAaAB1gWqAQMwLjW4AQPIAQD4AQGYAgWgAv0FwgIQECMYJxj4BRioAxiYAxiLA8ICFhAuGIAEGLEDGEMYqAMYmAMYigUYiwPCAg0QABiABBhDGIoFGIsDwgIIEAAYgAQYiwPCAgoQABiABBhDGIoFwgIOEC4YgAQYqAMYmAMYiwPCAhQQABiABBjjAhimAxj4BRioAxiLA8ICFBAuGIAEGKYDGMcBGKgDGIsDGK8BmAMAiAYBkgcDMC41oAfyFw&sclient=mobile-gws-wiz-img#vhid=s_8Cp2QqynweDM&vssid=mosaic)
+![](https://cdn.discordapp.com/attachments/697566222925168740/1331663539743490079/20220620_115037.jpg?ex=67926fd0&is=67911e50&hm=6b3f96f548ce136937841d2e80e9371ac06b5695421ecd5ac08993be65771e5f&)
