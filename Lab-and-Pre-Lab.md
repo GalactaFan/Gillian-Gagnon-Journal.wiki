@@ -1,8 +1,10 @@
 * LAB 1-1 NETWORK CONNECTIVITY
 
-__***Objectives: Test simple network connectivity using common command-line tools like ping, tracert, and nslookup.  Introduce concepts of IP addresses and hostnames.***__
+**Instructions:**
 
-__***Remember, for each lab your tech journal should include:***__
+***Objectives: Test simple network connectivity using common command-line tools like ping, tracert, and nslookup.  Introduce concepts of IP addresses and hostnames.***_
+
+***Remember, for each lab your tech journal should include:***
 
 
 **A brief (one sentence) summary describing what you did in the lab:**
