@@ -17,11 +17,11 @@
 
 2. **Any commands or instructions that you found useful and will need to use again in the future:**
 
-***ipconfig: (Internet Protocol Configuration): An Ipconfig is a command that shows the user their network configurations. Some of these configurations include IP addresses and subnet masks. ***
+***ipconfig: (Internet Protocol Configuration): An Ipconfig is a command that shows the user their network configurations. Some of these configurations include IP addresses and subnet masks.***
 
 ***Tracert: (Trace Route): A trace route show how information travels, or hops, from one place to the next. It deals with data packets.***  
 
-***nslookup: (Name server lookup): An nslookup shows the IP address that is attached to a domain name (DNS).***
+***Nslookup: (Name server lookup): An nslookup shows the IP address that is attached to a domain name (DNS).***
 
 ***Ping: (Packet Internet): The ping of something measures the time it takes to connect, and the connection of two devices. It can help diagnose network problems, and it deals with info packets.***
 
