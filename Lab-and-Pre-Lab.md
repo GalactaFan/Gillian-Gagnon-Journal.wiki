@@ -16,4 +16,9 @@ Ping: (Packet Internet): The ping of something measures the time it takes to con
 
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them: There was only one major issue I faced when attempting this lab. While working on nslookup, for some reason, I could not connect to google or chrome. This was because I had somehow messed up my champ/user: or, what I believe is the command line prompt. I had to type in "help", which I remembered from my own experience was a prompt that brought up a guideline. From there, I (explain what I did), and somehow fixed my issue. Here's a photo I took of the issue, and how I fixed it:
 
+![Error Example](https://github.com/user-attachments/assets/799ba04e-7ba6-4287-ba88-c47ae3151d89)
+
+![CaptureFIX](https://github.com/user-attachments/assets/25b294ab-676c-4298-a242-12227c53c89c)
+
+
 Individual labs will also contain specific items to include or questions to answer within your tech journal. (For this lab, you'll find them at the very end of this document: The only thing at the end of the Lab document was to submit a link to this journal, so I will leave this journal with a note. The command prompt is easy to use. It's just knowing the little details that truly matters. Such as where to put a space, or what to do if for some reason, alter the command line prompt. Troubleshooting is something I will have to work on in the future. 
