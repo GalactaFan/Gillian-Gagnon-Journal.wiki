@@ -11,9 +11,9 @@
 
 1. **A brief (one sentence) summary describing what you did in the lab:**
 
-***In lab 1-1 Network Connectivity, I explored what the command prompt does, and how it interacts with a system. I started the project by first turning off the firewall, and both the private and public networks of my virtual machine. Then, I ran a list of commands, such as ipconfig, nslookup, tracert, and ping, which all either searched or tested for an ip address in the system. 
+***In lab 1-1 Network Connectivity, I explored what the command prompt does, and how it interacts with a system. I started the project by first turning off the firewall, and both the private and public networks of my virtual machine. Then, I ran a list of commands, such as ipconfig, nslookup, tracert, and ping, which all either searched or tested for an ip address in the system.***
 
-***Furthermore, I explored how firewalls protect users, as with a firewall, I was unable to connect to my colleague's computer. Hostnames were also something I learned about. Overall, I experimented with configurations, data packets, DNS, and connectivity. ***
+***Furthermore, I explored how firewalls protect users, as with a firewall, I was unable to connect to my colleague's computer. Hostnames were also something I learned about. Overall, I experimented with configurations, data packets, DNS, and connectivity.***
 
 2. **Any commands or instructions that you found useful and will need to use again in the future:**
 
