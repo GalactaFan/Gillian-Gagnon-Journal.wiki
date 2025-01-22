@@ -1,5 +1,4 @@
-### I'm logged in but the file, (the example of what the wiki's are supposed to look like) won't load so...
-### I tried my best to set up something as a place holder. 
+###Yaaaay I was told my wiki looked okay: 
 
-![image](https://github.com/user-attachments/assets/30fa6530-bf85-4291-8458-5b4d588a0d19)
 
+![](https://www.google.com/search?q=happy+dog+irl&client=ms-android-tmus-us-rvc3&sca_esv=7a9597db14345c5b&udm=2&biw=384&bih=696&sxsrf=ADLYWIJ7955ltEg3qAAvxuG_1b4-rJfP0g%3A1737563287565&ei=lxyRZ7-ZIqP-ptQPxfj2-Ac&oq=happy+dog+irl&gs_lp=EhJtb2JpbGUtZ3dzLXdpei1pbWcaAhgCIg1oYXBweSBkb2cgaXJsMgUQABiABDIGEAAYChgeMgQQABgeMgQQABgeMgYQABgKGB5I_Q1QsAZYswtwAHgAkAEAmAGtAaAB1gWqAQMwLjW4AQPIAQD4AQGYAgWgAv0FwgIQECMYJxj4BRioAxiYAxiLA8ICFhAuGIAEGLEDGEMYqAMYmAMYigUYiwPCAg0QABiABBhDGIoFGIsDwgIIEAAYgAQYiwPCAgoQABiABBhDGIoFwgIOEC4YgAQYqAMYmAMYiwPCAhQQABiABBjjAhimAxj4BRioAxiLA8ICFBAuGIAEGKYDGMcBGKgDGIsDGK8BmAMAiAYBkgcDMC41oAfyFw&sclient=mobile-gws-wiz-img#vhid=s_8Cp2QqynweDM&vssid=mosaic)
