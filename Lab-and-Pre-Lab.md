@@ -2,9 +2,9 @@
 
 **Instructions:**
 
-***Objectives: Test simple network connectivity using common command-line tools like ping, tracert, and nslookup.  Introduce concepts of IP addresses and hostnames.***_
+**Objectives: Test simple network connectivity using common command-line tools like ping, tracert, and nslookup.  Introduce concepts of IP addresses and hostnames.**
 
-***Remember, for each lab your tech journal should include:***
+**Remember, for each lab your tech journal should include:**
 
 
 **A brief (one sentence) summary describing what you did in the lab:**
