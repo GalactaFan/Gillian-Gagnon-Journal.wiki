@@ -25,4 +25,4 @@ An organization owns 129.170.0.0/16.
  
 Devices use binary language to connect through a network. 
 
-When we send packets through the network, we wont know where its going until layer three of 7 layers of 
+When we send packets through the network, we wont know where its going until layer three of 7 layers of OSI. 
