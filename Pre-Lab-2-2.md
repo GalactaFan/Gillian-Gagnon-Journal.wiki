@@ -1,4 +1,4 @@
-**Pre Lab 2-2
+**Pre Lab 2-2**
 
 How do you deploy workstations and switches in Packet Tracer:
 
