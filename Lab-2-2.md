@@ -1,3 +1,5 @@
+**LAB 2-2, Gillian Gagnon:**
+
 Understand the role of MAC addresses in LAN communication: 
 
 The role of a MAC address is to act as an identifier, preventing issues and confusion on a Local Area Network. It ensures that anything needing to be sent to that MAC address is actually delivered and not lost in transit.
