@@ -1,14 +1,29 @@
-How do you deploy workstations and switches in Packet Tracer: The way I deploy workstations, and switches in packet tracer, is by setting them in specifc layouts, and then by connecting them through wires. I did this by searching through Netwrok DEvices and End Devices. After placing these devices, I had to make sure the IP adresses were accurate, and the Subnet numbers matched.
+##Pre Lab 2-2
 
-How do connect these devices with cables: I connect these devices by using cables labeled Copper Straight-Through ,and a Copper-cross over. I first use the Copper Straight-Through, which is designed to connect varying ntework devices. For instance, we were connecting a PC, to a switch. The Copper-cross over wire is for, (at least this LAB) linking switches together. It connects devices together directly. The first wire connects devices that are similar, while a Copper-cross ocer connects devices that dont align. 
- 
-How do you access the command-line terminal on a Packet Tracer PC: The user, in accsessing the command-line terminal, must select a PC, and then select the Desktop Tab. From there, a command-prompt button should show. 
+How do you deploy workstations and switches in Packet Tracer:
 
+The way I deploy workstations and switches in Packet Tracer is by setting them in specific layouts and then connecting them through wires. I do this by searching through Network Devices and End Devices. After placing these devices, I make sure the IP addresses are accurate and the subnet numbers match.
 
-A brief (one sentence) summary describing what you did in the lab: In Pre Lab 2-2, I experimedted in packet tracer. I deployed six PC's, and through various methods, connected them to switches, and eventally learned what I was doing, and how it applied to real life. The point of this lab was to see how devices connect, and how to connect them. For instance, I learned what a Copper Straight-Through wire did, and how I would, theretically, aplly to an actual device. 
+How do you connect these devices with cables: 
 
-Any commands or instructions that you found useful and will need to use again in the future: The only real command we used in this Lab was PING. I already know what ping does, but for the sake of explaing my comprehension: the command Ping tests the connectivity between devices by sending data packets. It tells the user if a host is accessible. 
+I connect these devices using cables labeled Copper Straight-Through and Copper Cross-Over. I first use the Copper Straight-Through, which is designed to connect varying network devices. For instance, I connected a PC to a switch. The Copper Cross-Over wire is used (at least in this lab) for linking switches together. It connects devices directly. The first wire connects devices that are different, while the Copper Cross-Over connects devices that are similar.
 
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them: There we no issues I faced besides my lack of comprehension, (but unfortunately that will forever be an issue.) AT first, I did not know what PCO stood for. Then, after asking Prof.Lakysha, I found it literally meant PC 0. Other than that, besides checking to make sure what I was doing was correct, I found no major issues to arrise when doing this LAB.  
+How do you access the command-line terminal on a Packet Tracer PC: 
 
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document: Once again, there was nothing at the end of this LAB, besides to move onto the next LAB. As a result, I will leave this LAb with a note. This LAB truly hit home on what certain wires did, if anything else. It lead to me looking up more about ethernet cables, where I read about Cat5e cables, and so forth.
+To access the command-line terminal, the user must select a PC and then select the Desktop tab. From there, a command-prompt button should appear.
+
+A brief (one-sentence) summary describing what you did in the lab:
+
+In Pre Lab 2-2, I experimented in Packet Tracer, deploying six PCs and connecting them to switches in various ways, which helped me understand how devices connect and how this applies to real-life situations. The goal of this lab was to see how devices connect and to understand the use of wires, such as the Copper Straight-Through wire, and how I would apply this knowledge to actual devices.
+
+Any commands or instructions that you found useful and will need to use again in the future:
+
+The only real command we used in this lab was PING. I already know what ping does, but to explain my understanding: the command "ping" tests the connectivity between devices by sending data packets and tells the user if a host is accessible.
+
+Any problems you ran into during the lab, and what troubleshooting steps you took to fix them: 
+
+There were no issues besides my initial lack of comprehension (but that will always be a challenge). At first, I didn’t know what "PCO" stood for. After asking Prof. Lakysha, I learned it literally meant "PC 0." Other than that, after checking to ensure I was doing things correctly, I didn’t encounter any major issues during this lab.
+
+Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document: 
+
+Once again, there was nothing at the end of this lab, except to move on to the next one. This lab really helped me understand what certain wires do. It led me to research more about Ethernet cables, like Cat5e cables, and so on.
