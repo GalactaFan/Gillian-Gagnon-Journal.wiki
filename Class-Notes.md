@@ -26,3 +26,15 @@ An organization owns 129.170.0.0/16.
 Devices use binary language to connect through a network. 
 
 When we send packets through the network, we wont know where its going until layer three of 7 layers of OSI. 
+***
+1-27-25:
+
+Lan can only communicate Lan to Lan. 
+
+Lan has evolved from using linear bus: And then to a star bus. Switches still act like hubs. Star look like hubs, but it doesn't do any packet filtering. It just takes a packet and sends it to all ports on the computer. Hubs are layer one (physical) devices. 
+
+In networks, switches connect devices. They are layer two devices. They inspect for MAC addresses and help keep track of IP's and information. Switches are called switches because they have tables. They're are a few different switches, like CAM tables, or MAC tables. Tables are built from inspecting data. 
+
+Ethernets are layer one devices. Ethernet switches are layer two and examine ethernet frames. There is no collision.  
+
+Lan find MAC addresses through ARP. ARP helps communication. 
