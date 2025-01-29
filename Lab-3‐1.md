@@ -1,6 +1,9 @@
-##Gillian Lab 3-3
+Gillian Lab 3-3
+
 
 **Understand how ARP is used between hosts on a LAN:**
+
+ARP is used between hosts on a LAN by
 
 **Recognize the basic flow of ARP:**
 
@@ -18,5 +21,4 @@
 
 **Optional, If you have administrator access to a Windows 10 system, can you figure out how to install wireshark, dump your arp cache, and capture the associated arp traffic to and from your default gateway?  You will likely need to do this in follow on networking classes or in the likely event that you get a Windows VM in near future:**
 
-I don't think I have administrator access to Windows, yet. 
 
