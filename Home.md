@@ -6,3 +6,5 @@ Here's a dog for your time:
 
 
 A lot of what I'll eventually write won't make sense. Thanks in advance for attempting to read it. 
+
+One last entry added on Jan 29th. Thank you so much, Prof. Lakysha. 
